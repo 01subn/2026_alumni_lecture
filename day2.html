@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2일차 · 프로젝트 &amp; 피드백 — 졸업생 이수빈</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="progress" id="progress"></div>
+
+    <!-- 상단 메뉴 -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="#top" class="logo">LEE SUBIN</a>
+            <nav class="gnb" id="gnb" aria-label="주요 메뉴">
+                <a href="#brief">과제</a>
+                <a href="#process">진행 방법</a>
+                <a href="#feedback">피드백</a>
+                <span class="day-switch"><a href="index.html">DAY 1</a><a href="day2.html" class="is-current" aria-current="page">DAY 2</a></span>
+                <a href="https://01subn.github.io/2025_LeeSubin_Portfolio/" class="gnb-cta" target="_blank" rel="noopener">포트폴리오 ↗</a>
+            </nav>
+            <button class="menu-btn" id="menuBtn" aria-label="메뉴 열기"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <!-- 사이드 내비게이션 -->
+    <nav class="side-nav" id="sideNav" aria-label="섹션 바로가기">
+        <a href="#top" data-label="처음으로"></a>
+        <a href="#today" class="is-part" data-label="오늘의 순서"></a>
+        <a href="#side" data-label="사이드 프로젝트"></a>
+        <a href="#brief" data-label="주제 고르기"></a>
+        <a href="#process" data-label="진행 방법"></a>
+        <a href="#prompt" data-label="시작 프롬프트"></a>
+        <a href="#schedule" data-label="시간표 · 제출"></a>
+        <a href="#feedback" data-label="피드백"></a>
+    </nav>
+
+    <main id="top">
+
+            <!-- 비주얼 -->
+            <section class="hero">
+                <div class="hero-inner">
+                    <h1 class="hero-title">
+                        <span class="line"><span>오늘은</span></span>
+                        <span class="line"><span><em>직접</em> 만들어 봅시다!</span></span>
+                    </h1>
+                    <p class="hero-sub">포트폴리오 또는 UX/UI 주제 하나를 골라 프로젝트를 진행하고, 피드백까지 함께해요.</p>
+                </div>
+                <a href="#today" class="scroll-down" aria-label="아래로 스크롤">SCROLL</a>
+            </section>
+
+            <!-- ================= 오늘의 순서 ================= -->
+            <section class="part" id="today">
+                <p class="eyebrow">DAY 02</p>
+                <h2 class="part-title">프로젝트<br>&amp; 피드백</h2>
+                <p class="lead">1일차에 본 방식 그대로, <strong>Claude(무료 버전)와 함께 직접 화면을 만들어요.</strong></p>
+                <nav class="chapter-list" aria-label="2일차 목차">
+                    <a href="#side"><span class="ch-num">00</span><span class="ch-title">사이드 프로젝트 구경</span><span class="ch-arrow">→</span></a>
+                    <a href="#brief"><span class="ch-num">01</span><span class="ch-title">주제 고르기</span><span class="ch-arrow">→</span></a>
+                    <a href="#process"><span class="ch-num">02</span><span class="ch-title">진행 방법</span><span class="ch-arrow">→</span></a>
+                    <a href="#schedule"><span class="ch-num">03</span><span class="ch-title">시간표 &amp; 제출</span><span class="ch-arrow">→</span></a>
+                    <a href="#feedback"><span class="ch-num">04</span><span class="ch-title">피드백</span><span class="ch-arrow">→</span></a>
+                </nav>
+            </section>
+
+            <!-- WARM UP 사이드 프로젝트 -->
+            <section class="section" id="side">
+                <div class="sec-head">
+                    <div>
+                        <span class="sec-num">WARM UP — SIDE PROJECT</span>
+                        <h2>재미로 만들어도<br>충분해요</h2>
+                    </div>
+                    <p class="desc">시작하기 전에, 제가 친구들과 <strong>바이브 코딩</strong>으로<br>재미 삼아 만든 랜딩페이지 하나 보여드릴게요.</p>
+                </div>
+
+                <div class="case-hero">
+                    <div class="case-hero-text">
+                        <span class="case-logo is-pink">니내내친</span>
+                        <h3>친구들과 만든 모임 랜딩페이지</h3>
+                        <p class="case-copy">“니친구가내친구 · 내친구가니친구”</p>
+                        <p>마니또 게임을 하고 싶은데 인원이 3명뿐이라, “사람을 모으자!”에서 시작했어요.<br>모임 소개부터 일정, 준비물까지 페이지 하나에 담았어요.</p>
+                        <ul class="tools"><li>바이브 코딩</li><li>HTML · CSS · JS</li><li>GitHub Pages</li></ul>
+                        <a href="https://01subn.github.io/2026ninaenaechin_songmangz/" class="btn" target="_blank" rel="noopener">사이트 보러 가기 ↗</a>
+                    </div>
+                    <div class="browser">
+                        <div class="browser-bar"><span class="dots"><i></i><i></i><i></i></span><span>01subn.github.io/2026ninaenaechin_songmangz</span></div>
+                        <img src="images/side/ninaenaechin.png" alt="니내내친 모임 랜딩페이지 첫 화면" loading="lazy">
+                    </div>
+                </div>
+                <!-- 실제 프롬프트 -->
+                <div class="works-head">
+                    <h3>실제로 보낸 프롬프트</h3>
+                    <span class="hint">이 프롬프트 한 번으로 시작했어요</span>
+                </div>
+                <div class="code-block prompt is-wrap">
+                    <div class="code-bar"><span class="dots"><i></i><i></i><i></i></span><span>니내내친 · 첫 요청</span></div>
+                    <button class="copy-btn">복사</button>
+<pre><code>친구들이랑 모임 약속을 하나 만들었는데 이게 되게 재밌어서 한번 랜딩페이지로 만들려고 해
+
+모임 이름 : 니내내친 (니친구가내친구내친구가니친구)
+일시 : 26년 05월 16일 토요일
+장소 : 망원 한강공원
+준비물 : 마니또 선물, 개인이 마실 주류 및 음료, 가벼운 마음가짐
+컬러 : 블랙에 형광핑크(포인트컬러)
+
+모임 목적 : 친구의 친구를 빼앗으며 꿈에 그리던 3인 이상 마니또 게임 진행
+내용 : 각자 친구들을 데려와 소개하고 모두 함께 마니또 선물을 교환하고 친목을 다진다.
+주최/주관 : 송망즈(송도+망원 s 라는 뜻)
+
+니내내친의 뜻 : 니친구가내친구내친구가니친구 라는 뜻으로 너의 친구가 나의 것이고, 나의 친구가 너의것이라는 의미를 가진다.
+
+니내내친의 역사 : 3명의 멤버가 2025년 연말을 맞이하여 서로를 위한 '마니또 게임'을 기획하였어나, 마니또 게임 특성상 3명의 인원으로는 매끄러운 진행이 불가능하여 '사람을 모으자!'라는 취지로 시작되었다.
+
+니내내친 함께하기위한 조건(유머용) : 새 친구를 만들고 싶은데 낯선 곳은 어려우신 분, 친구가 없진 않은데 그렇다고 많지도 않으신 분, 친구의 친구가 탐나는데 그동안 숨기신 분, 무리에 잘 녹아드는 둥근 성격 가진 사람, 성격이 내향형이거나 외향형, 내향형과 외향형 그 사이 어딘가의 성향을 가진 사람, 여럿이서 놀고 싶은데 친구가 없는 사람, 오늘 하루만 보고 말아도 실망하지 않을 사람, 그래도 앞으로 계속 볼 마음이 있는 사람,....
+
+니내내친에서 하는 것 (1)친목도모 (2)마니또게임 (3)진대타임
+
+html로 바로 구성해줘</code></pre>
+                </div>
+
+                <!-- 프롬프트 포인트 -->
+                <div class="retro">
+                    <article class="retro-card">
+                        <span class="retro-label">INFO</span>
+                        <h3>내용을 다 줬어요</h3>
+                        <p>일시, 장소, 준비물, 목적까지 페이지에 들어갈 내용을 먼저 다 적었어요. AI가 지어낼 틈이 없어요.</p>
+                    </article>
+                    <article class="retro-card">
+                        <span class="retro-label">COLOR</span>
+                        <h3>컬러를 정했어요</h3>
+                        <p>“블랙에 형광핑크” 한 줄로 분위기가 정해졌어요. 메인 컬러 하나만 정해도 결과가 달라져요.</p>
+                    </article>
+                    <article class="retro-card is-yellow">
+                        <span class="retro-label">TONE</span>
+                        <h3>말투를 보여줬어요</h3>
+                        <p>“유머용” 조건처럼 원하는 말투를 직접 써서 보여줬어요. 그래서 문구까지 우리 모임다워졌어요.</p>
+                    </article>
+                </div>
+
+                <p class="caption-note">↑ 거창한 주제가 아니어도 괜찮아요. 내가 재밌는 걸 만들면 끝까지 만들게 돼요.</p>
+            </section>
+
+            <!-- 01 주제 고르기 -->
+            <section class="section" id="brief">
+                <div class="sec-head">
+                    <div>
+                        <span class="sec-num">01 — BRIEF</span>
+                        <h2>주제를<br>하나 골라요</h2>
+                    </div>
+                    <p class="desc">두 트랙 중 하나를 골라요.<br>크게 만들기보다 <strong>한 화면을 제대로</strong> 만드는 게 목표예요.</p>
+                </div>
+
+                <div class="tracks">
+                    <article class="track">
+                        <span class="track-label">TRACK A</span>
+                        <h3>포트폴리오</h3>
+                        <p class="track-desc">나를 소개하는 웹 포트폴리오를 만들어요.</p>
+                        <ul class="bullets">
+                            <li>지금 가진 작업물로 웹 포트폴리오 메인 만들기</li>
+                            <li>또는 기존 포트폴리오의 프로젝트 한 개를 웹페이지로 리뉴얼</li>
+                        </ul>
+                        <div class="track-out"><span>결과물</span>메인 1페이지 + 프로젝트 상세 1페이지</div>
+                    </article>
+                    <article class="track is-yellow">
+                        <span class="track-label">TRACK B</span>
+                        <h3>UX/UI 주제</h3>
+                        <p class="track-desc">문제 하나를 정해서 화면으로 해결해요.</p>
+                        <ul class="bullets">
+                            <li>자주 쓰는 앱의 불편한 점 하나를 개선하기</li>
+                            <li>또는 학교생활에 필요한 작은 서비스 화면 기획하기</li>
+                        </ul>
+                        <div class="track-out"><span>결과물</span>핵심 화면 1~3장 (모바일 기준)</div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- 02 진행 방법 -->
+            <section class="section" id="process">
+                <div class="sec-head">
+                    <div>
+                        <span class="sec-num">02 — PROCESS</span>
+                        <h2>이 순서대로<br>진행해요</h2>
+                    </div>
+                    <p class="desc">claude.ai 무료 버전으로 바로 HTML을 만들어요.<br>옆으로 넘기면서 한 단계씩 볼게요.</p>
+                </div>
+
+                <div class="steps-wrap">
+                    <div class="steps-nav">
+                        <button class="steps-btn" data-dir="-1" aria-label="이전 단계">←</button>
+                        <button class="steps-btn" data-dir="1" aria-label="다음 단계">→</button>
+                    </div>
+                    <ol class="steps" id="steps">
+                        <li class="step">
+                            <span class="step-num">01</span>
+                            <span class="step-date">주제</span>
+                            <h4>트랙과<br>주제 정하기</h4>
+                            <p>A 포트폴리오 / B UX/UI 중 하나를 고르고, 무엇을 만들지 정해요.</p>
+                        </li>
+                        <li class="step">
+                            <span class="step-num">02</span>
+                            <span class="step-date">정의</span>
+                            <h4>한 문장으로<br>정의하기</h4>
+                            <p>“<strong>누구</strong>를 위해 <strong>어떤 문제</strong>를 해결하는 화면인가?”를 한 문장으로 써요.</p>
+                        </li>
+                        <li class="step">
+                            <span class="step-num">03</span>
+                            <span class="step-date">구조</span>
+                            <h4>종이에<br>구조 스케치</h4>
+                            <p>예쁘게 말고 박스로만. 어떤 정보가 어디에 들어갈지 그려요.</p>
+                        </li>
+                        <li class="step">
+                            <span class="step-num">04</span>
+                            <span class="step-date">제작</span>
+                            <h4>Claude에게<br>HTML 요청하기</h4>
+                            <p>claude.ai에서 새 대화를 열고, 스케치와 정의한 문장을 바탕으로 요청해요. 아래 시작 프롬프트를 써도 좋아요.</p>
+                        </li>
+                        <li class="step">
+                            <span class="step-num">05</span>
+                            <span class="step-date">수정</span>
+                            <h4>미리보기 보면서<br>고치기</h4>
+                            <p>채팅 옆 미리보기(아티팩트)에서 결과를 보고, 마음에 안 드는 부분을 한 번에 모아서 구체적으로 요청해요.</p>
+                        </li>
+                        <li class="step is-goal">
+                            <span class="step-num">06</span>
+                            <span class="step-date">발표</span>
+                            <h4>공유 &amp; 피드백 🎉</h4>
+                            <p>만든 화면을 보여주고 서로 피드백을 주고받아요.</p>
+                        </li>
+                    </ol>
+                </div>
+
+                <!-- 시작 프롬프트 -->
+                <div class="works-head" id="prompt">
+                    <h3>시작 프롬프트</h3>
+                    <span class="hint">복사해서 [ ] 부분만 바꿔 쓰세요</span>
+                </div>
+                <div class="prompt-grid">
+                    <div class="code-block prompt">
+                        <div class="code-bar"><span class="dots"><i></i><i></i><i></i></span><span>TRACK A · 포트폴리오</span></div>
+                        <button class="copy-btn">복사</button>
+<pre><code>내 웹 포트폴리오 메인 페이지를 만들어줘.
+- 나는 [전공/관심 분야] 디자이너야
+- 대표 프로젝트: [프로젝트 이름 3개]
+- 분위기: [예) 깔끔하고 밝은 / 대담한 타이포]
+- 메인 컬러: [색상]
+- HTML 파일 하나로 (CSS·JS 포함)
+- 아티팩트로 미리보기 되게
+- PC와 모바일 반응형</code></pre>
+                    </div>
+                    <div class="code-block prompt">
+                        <div class="code-bar"><span class="dots"><i></i><i></i><i></i></span><span>TRACK B · UX/UI 주제</span></div>
+                        <button class="copy-btn">복사</button>
+<pre><code>[서비스/앱 이름]의 [화면 이름] 화면을 개선한 시안을 HTML로 만들어줘.
+- 사용자: [누가 쓰는지]
+- 지금 문제: [불편한 점 한 줄]
+- 개선 방향: [어떻게 바꾸고 싶은지]
+- 모바일 390px 기준
+- HTML 파일 하나로 (CSS·JS 포함)
+- 아티팩트로 미리보기 되게
+- 버튼을 누르면 다음 화면으로 넘어가게</code></pre>
+                    </div>
+                </div>
+                <!-- AI 티 줄이는 법 -->
+                <div class="works-head" id="less-ai">
+                    <h3>AI 티 줄이는 법</h3>
+                    <span class="hint">규칙을 줄수록 AI 기본값이 사라져요</span>
+                </div>
+                <div class="retro">
+                    <article class="retro-card">
+                        <span class="retro-label">DON'T</span>
+                        <h3>하지 말 것을 적기</h3>
+                        <ul class="bullets">
+                            <li>그라데이션 · 네온 · 글래스 효과</li>
+                            <li>아이콘 대신 이모지</li>
+                            <li>모든 요소를 카드로 감싸기</li>
+                            <li>“혁신적인”, “스마트한” 같은 문구</li>
+                        </ul>
+                    </article>
+                    <article class="retro-card">
+                        <span class="retro-label">REF</span>
+                        <h3>레퍼런스를 콕 집기</h3>
+                        <ul class="bullets">
+                            <li>“깔끔하게” 대신 “토스처럼 흰 배경, 큰 숫자, 굵은 제목”</li>
+                            <li>캡처를 올리고 “배치와 여백 느낌만 참고해줘”</li>
+                            <li>똑같이 베끼라고는 하지 않기</li>
+                        </ul>
+                    </article>
+                    <article class="retro-card is-yellow">
+                        <span class="retro-label">SIZE</span>
+                        <h3>수치로 정해 주기</h3>
+                        <ul class="bullets">
+                            <li>폰트: 제목 24px / 본문 15px / 보조 13px</li>
+                            <li>여백: 좌우 20px, 섹션 간격 32px</li>
+                            <li>컬러: 메인 1개 + 회색 계열</li>
+                            <li>디자이너가 제일 잘하는 부분이에요!</li>
+                        </ul>
+                    </article>
+                </div>
+                <div class="prompt-grid">
+                    <div class="code-block prompt">
+                        <div class="code-bar"><span class="dots"><i></i><i></i><i></i></span><span>프롬프트 끝에 붙이기</span></div>
+                        <button class="copy-btn">복사</button>
+<pre><code>디자인 규칙:
+- 그라데이션, 글래스모피즘, 네온 효과 쓰지 마
+- 이모지를 아이콘 대신 쓰지 마
+- 모든 요소를 카드로 감싸지 말고 여백과 선으로 나눠
+- 그림자는 거의 쓰지 마
+- 모서리 둥글기는 4px 정도로 작게
+- 컬러는 메인 1개 + 회색 계열만
+- 문구와 더미 데이터는 실제 서비스처럼 구체적으로</code></pre>
+                    </div>
+                    <div class="code-block prompt">
+                        <div class="code-bar"><span class="dots"><i></i><i></i><i></i></span><span>이미 만든 결과 고칠 때</span></div>
+                        <button class="copy-btn">복사</button>
+<pre><code>지금 디자인이 너무 AI가 만든 것 같아.
+실제 앱스토어에 있는 서비스처럼 보이게 바꿔줘.
+- 장식은 빼고
+- 정보 위계(제목-본문-보조)를 더 분명하게
+- 여백을 넉넉하게</code></pre>
+                    </div>
+                </div>
+
+                <p class="caption-note">💡 무료 버전은 일정 시간마다 사용량 제한이 있어요. 수정할 점은 잘게 나누지 말고 한 번에 모아서 요청하세요. 결과는 코드를 복사하거나 다운로드해서 꼭 저장해 두세요.</p>
+            </section>
+
+            <!-- 03 시간표 & 제출 -->
+            <section class="section" id="schedule">
+                <div class="sec-head">
+                    <div>
+                        <span class="sec-num">03 — SCHEDULE</span>
+                        <h2>시간표<br>&amp; 제출</h2>
+                    </div>
+                    <p class="desc">1일차에 시간이 남으면 주제 정하기까지<br>미리 시작해도 좋아요.</p>
+                </div>
+
+                <ul class="share-list">
+                    <li><span class="sl-num"><span class="fill">DAY 1</span></span><strong>주제 정하기</strong><p>트랙 선택 · 한 문장 정의 · 구조 스케치 <span class="fill">(시간 남는 만큼)</span></p></li>
+                    <li><span class="sl-num"><span class="fill">00:00</span></span><strong>제작</strong><p>claude.ai에서 만들고 미리보기로 보며 수정해요.</p></li>
+                    <li><span class="sl-num"><span class="fill">00:00</span></span><strong>발표 &amp; 피드백</strong><p>한 사람당 <span class="fill">3분</span> 발표 + 피드백</p></li>
+                    <li><span class="sl-num">제출</span><strong>제출 방법</strong><p><span class="fill">예) 아티팩트 공유 링크 또는 HTML 파일을 OO에 올리기</span></p></li>
+                </ul>
+            </section>
+
+            <!-- 04 피드백 -->
+            <section class="section" id="feedback">
+                <div class="sec-head">
+                    <div>
+                        <span class="sec-num">04 — FEEDBACK</span>
+                        <h2>이렇게<br>피드백해요</h2>
+                    </div>
+                    <p class="desc">잘한 점, 바꿔볼 점, 다음 단계를<br>하나씩만 짧게 이야기해요.</p>
+                </div>
+
+                <div class="retro">
+                    <article class="retro-card">
+                        <span class="retro-label">KEEP</span>
+                        <h3>잘한 점</h3>
+                        <p>그대로 가져가면 좋을 것 한 가지</p>
+                    </article>
+                    <article class="retro-card">
+                        <span class="retro-label">TRY</span>
+                        <h3>바꿔볼 점</h3>
+                        <p>바꾸면 더 좋아질 것 한 가지</p>
+                    </article>
+                    <article class="retro-card is-yellow">
+                        <span class="retro-label">NEXT</span>
+                        <h3>다음 단계</h3>
+                        <p>Claude에게 다음으로 요청해 볼 것 한 가지</p>
+                    </article>
+                </div>
+
+                <div class="works-head">
+                    <h3>발표 전 셀프 체크</h3>
+                    <span class="hint">눌러서 체크해 보세요</span>
+                </div>
+                <div class="checklist">
+                    <label class="check"><input type="checkbox"><span class="check-num">01</span><strong>문제 정의</strong><span class="check-desc">누구를 위한 어떤 화면인지 한 문장으로 말할 수 있나요?</span></label>
+                    <label class="check"><input type="checkbox"><span class="check-num">02</span><strong>정보 구조</strong><span class="check-desc">가장 중요한 정보가 가장 먼저 보이나요?</span></label>
+                    <label class="check"><input type="checkbox"><span class="check-num">03</span><strong>시각 디자인</strong><span class="check-desc">색, 글자 크기, 여백이 일관되나요?</span></label>
+                    <label class="check"><input type="checkbox"><span class="check-num">04</span><strong>동작</strong><span class="check-desc">버튼과 링크가 실제로 눌리고 넘어가나요?</span></label>
+                    <label class="check"><input type="checkbox"><span class="check-num">05</span><strong>반응형</strong><span class="check-desc">휴대폰 크기에서도 깨지지 않나요?</span></label>
+                    <label class="check"><input type="checkbox"><span class="check-num">06</span><strong>요청 기록</strong><span class="check-desc">Claude에게 어떻게 요청했는지 설명할 수 있나요?</span></label>
+                </div>
+
+                <blockquote class="big-quote">
+                    <span class="bq-label">오늘의 목표</span>
+                    <p>완벽한 결과물보다,<br>요청하고 고쳐 보는 경험이 더 중요해요.</p>
+                </blockquote>
+            </section>
+
+            <!-- 푸터 -->
+            <footer class="footer">
+                <div class="footer-inner">
+                    <div class="footer-brand">
+                        <strong>LEE SUBIN</strong>
+                        <p>광고 · 마케팅 · IT 업계 디자이너</p>
+                        <a href="mailto:subn___@naver.com" class="footer-mail">subn___@naver.com ↗</a>
+                    </div>
+                    <nav class="footer-col" aria-label="푸터 메뉴">
+                        <span class="footer-label">MENU</span>
+                        <a href="#brief">과제</a>
+                        <a href="#process">진행 방법</a>
+                        <a href="#top">맨 위로 ↑</a>
+                    </nav>
+                    <div class="footer-col">
+                        <span class="footer-label">LINK</span>
+                        <a href="https://01subn.github.io/2025_LeeSubin_Portfolio/" target="_blank" rel="noopener">포트폴리오 ↗</a>
+                    </div>
+                    <a href="index.html" class="footer-next">
+                        <span class="footer-label">PREV</span>
+                        <strong>DAY 1</strong>
+                        <p>취업과정 &amp; 작업 방식 다시 보기 →</p>
+                    </a>
+                </div>
+                <div class="footer-bottom">
+                    <span>© 2026 Lee Subin</span>
+                    <span>졸업생 특강 · 2일차</span>
+                </div>
+            </footer>
+    </main>
+
+    <button class="to-top" id="toTop" aria-label="맨 위로">↑</button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
